@@ -1,4 +1,4 @@
-const BUSINESS_EMAIL = "REPLACE_WITH_YOUR_BUSINESS_EMAIL@example.com";
+const BUSINESS_EMAIL = "stokeshighfrequency@gmail.com";
 
 function prepareForm(event) {
   const form = event.target;
