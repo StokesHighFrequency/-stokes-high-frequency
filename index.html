@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stokes High Frequency LLC | Music, Media & Entertainment</title>
+  <meta name="description" content="Stokes High Frequency LLC provides music production, live entertainment, event promotion, digital media, artist promotion, event tickets, and branded merchandise." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="frequency-grid"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Stokes High Frequency home">
+      <span class="brand-mark">SHF</span>
+      <span class="brand-name">Stokes High Frequency LLC</span>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact" class="nav-cta">Request Services</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Music • Media • Live Entertainment</p>
+        <h1>Elevating sound.<br />Creating experiences.</h1>
+        <p class="hero-text">
+          Stokes High Frequency LLC provides music production, artist promotion,
+          live entertainment, event promotion, digital media, event tickets,
+          and branded merchandise.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="button primary">Request a Quote</a>
+          <a href="#services" class="button secondary">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="wave">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section split">
+      <div>
+        <p class="section-label">About</p>
+        <h2>Creative services built for artists, businesses, and events.</h2>
+      </div>
+      <div>
+        <p>
+          Stokes High Frequency LLC is a St. Louis-based entertainment and media company.
+          We work with artists, organizations, and customers seeking professional creative
+          services, promotional support, live experiences, and media-related products.
+        </p>
+        <p>
+          Each project is handled through a clear scope, quote, payment arrangement,
+          and delivery timeline.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <p class="section-label">Services & Products</p>
+      <h2>What we provide</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Music Production</h3><p>Song development, beat production, recording support, mixing, mastering, and creative direction.</p></article>
+        <article class="card"><h3>Live Entertainment</h3><p>Entertainment coordination for concerts, private events, showcases, and branded experiences.</p></article>
+        <article class="card"><h3>Event Promotion</h3><p>Campaign planning, audience outreach, promotional content, and event marketing support.</p></article>
+        <article class="card"><h3>Digital Media</h3><p>Promotional videos, social media content, graphics, photography coordination, and campaign assets.</p></article>
+        <article class="card"><h3>Artist Promotion</h3><p>Release strategy, branding support, marketing consultation, and performance promotion.</p></article>
+        <article class="card"><h3>Event Tickets</h3><p>Ticket sales and event admission products for eligible Stokes High Frequency events.</p></article>
+        <article class="card"><h3>Branded Merchandise</h3><p>Apparel, accessories, and promotional merchandise connected to the SHF brand and events.</p></article>
+      </div>
+    </section>
+
+    <section id="process" class="section process">
+      <p class="section-label">How It Works</p>
+      <h2>A clear process from inquiry to delivery.</h2>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Send an inquiry</h3><p>Tell us the service, product, event, or project you need.</p></div>
+        <div class="step"><span>02</span><h3>Review the quote</h3><p>We provide pricing, scope, payment terms, and expected timing.</p></div>
+        <div class="step"><span>03</span><h3>Payment & delivery</h3><p>After approval and payment, we complete the work or fulfill the purchase.</p></div>
+      </div>
+    </section>
+
+    <section class="section business-info">
+      <div>
+        <p class="section-label">Business Information</p>
+        <h2>Stokes High Frequency LLC</h2>
+      </div>
+      <div class="info-list">
+        <p><strong>Location</strong><br />St. Louis, Missouri, United States</p>
+        <p><strong>Business Type</strong><br />Music, media, entertainment, event services, and merchandise</p>
+        <p><strong>Payments</strong><br />Major debit and credit cards accepted for approved purchases and services</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="section-label">Contact</p>
+        <h2>Tell us what you need.</h2>
+        <p>Use the form to request services, pricing, booking information, or event support.</p>
+      </div>
+      <form action="https://formsubmit.co/" method="POST" onsubmit="return prepareForm(event)">
+        <input type="hidden" name="_subject" value="New Stokes High Frequency inquiry" />
+        <input type="hidden" name="_captcha" value="false" />
+        <label>Name<input type="text" name="name" required /></label>
+        <label>Email<input type="email" name="email" required /></label>
+        <label>Phone <span>(optional)</span><input type="tel" name="phone" /></label>
+        <label>Service requested
+          <select name="service" required>
+            <option value="">Select one</option>
+            <option>Music Production</option>
+            <option>Live Entertainment</option>
+            <option>Event Promotion</option>
+            <option>Digital Media</option>
+            <option>Artist Promotion</option>
+            <option>Event Tickets</option>
+            <option>Branded Merchandise</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="button primary" type="submit">Submit Inquiry</button>
+        <p class="form-note" id="formNote">Before publishing, replace the form email in <strong>script.js</strong> with your business email.</p>
+      </form>
+    </section>
+
+    <section class="section policies">
+      <details id="privacy"><summary>Privacy Policy</summary><p>Customer information is collected only to respond to inquiries, provide requested services, process transactions, and communicate about projects or events. Stokes High Frequency LLC does not sell customer personal information.</p></details>
+      <details id="refunds"><summary>Refund & Cancellation Policy</summary><p>Custom service deposits may become nonrefundable once work begins or expenses are incurred. Event ticket refunds depend on the cancellation or postponement terms for the specific event. Any project-specific refund or cancellation terms will be disclosed before purchase.</p></details>
+      <details id="terms"><summary>Terms of Service</summary><p>Customers agree to the written scope, pricing, payment terms, and delivery schedule provided for each service or purchase. Custom projects, event services, tickets, and merchandise may include additional terms presented before payment.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Stokes High Frequency LLC</strong>
+      <p>Music • Media • Live Entertainment</p>
+    </div>
+    <p>© 2026 Stokes High Frequency LLC. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
